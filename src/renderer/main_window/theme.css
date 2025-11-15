@@ -1,0 +1,62 @@
+:root {
+  --primary-color: #8A2BE2; /* Violet Néon */
+  --secondary-color: #00BFFF; /* Bleu Ciel Profond */
+  --background-color: #1a1a2e; /* Fond Nuit Étoilée */
+  --text-color: #E0E0E0;
+  --glass-bg: rgba(26, 26, 46, 0.6); /* Fond verre dépoli */
+  --border-color: rgba(0, 191, 255, 0.5);
+}
+
+body {
+  background-color: var(--background-color);
+  color: var(--text-color);
+  font-family: 'Segoe UI', 'Roboto', 'Helvetica Neue', sans-serif;
+  margin: 0;
+  padding: 0;
+  overflow: hidden; /* Pour éviter les scrollbars sur la page principale */
+}
+
+/* Style de base pour l'application */
+#root {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+/* Effet verre dépoli (backdrop-filter) */
+.glass-effect {
+  background-color: var(--glass-bg);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px); /* Pour Safari */
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+}
+
+/* Barre de titre/onglets (simulation) */
+.header-bar {
+  display: flex;
+  align-items: center;
+  padding: 8px;
+  height: 50px;
+  background-color: rgba(0,0,0,0.2);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.header-bar h1 {
+  margin: 0;
+  padding: 0 20px;
+  font-size: 1.2em;
+  color: var(--primary-color);
+  text-shadow: 0 0 5px var(--primary-color);
+}
+
+/* Contenu principal */
+.main-content {
+  flex-grow: 1;
+  padding: 20px;
+}
+
+h1, h2, h3 {
+  color: var(--secondary-color);
+  text-shadow: 0 0 8px rgba(0, 191, 255, 0.7);
+}
